@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Nothing Goes Away — SDG 12
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Teko:wght@600&amp;display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+  <script type="importmap">
+   {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+  </script>
+ </head>
+ <body>
+  <div id="error">
+   Loading 3D environment… Internet access is required for Three.js.
+  </div>
+  <div class="shade">
+  </div>
+  <header>
+   <div>
+    <div class="title">
+     NOTHIN GGOES AWAY
+     <br/>
+     SDG 12 – Responsible Consumption and Production
+    </div>
+   </div>
+   <div class="nav">
+    <button aria-expanded="false" aria-label="Open menu" id="menuToggle">
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+    </button>
+    <nav hidden="" id="menu">
+     <button id="intro">
+      Intro
+     </button>
+     <a href="about.html">
+      About
+     </a>
+     <a href="discard.html">
+      Section 1
+     </a>
+     <a href="hidden-life.html">
+      Section 2
+     </a>
+     <a href="re-creation.html">
+      Section 3
+     </a>
+    </nav>
+   </div>
+  </header>
+  <div aria-label="Introduction" hidden="" id="info" role="dialog">
+   <button aria-label="Close introduction" id="closeIntro">
+    ×
+   </button>
+   <b>
+    THE ROOM OF CONSUMPTION
+   </b>
+   <p>
+    Every object has a life before and after we own it. Discarded things do not disappear; they become part of another environment.
+   </p>
+   <p>
+    Each room is a new arrangement of the same material world. Drag to explore. Select the TV or glowing portals to discover their stories.
+   </p>
+  </div>
+  <button aria-label="Generate a new room" id="resetRoom" title="Generate a new room" type="button">
+   <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+    <path d="M20 11a8 8 0 1 0-2 6">
+    </path>
+    <path d="M20 4v7h-7">
+    </path>
+   </svg>
+  </button>
+  <div id="hint">
+   Drag to explore 360° · Hover to discover · Click to enter
+  </div>
+  <footer>
+   <span id="edition">
+   </span>
+   <span id="loadcount">
+    LOADING SCANS…
+   </span>
+   <span id="compass">
+    N · 000°
+   </span>
+  </footer>
+  <div id="volumeControl">
+    <button id="muteButton" aria-label="Mute or unmute">
+        <svg width="20" height="20" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor"
+            stroke-width="1.5">
+            <path d="M3 9v6h4l5 4V5L7 9H3z"/>
+            <path id="soundWaves"
+                d="M15 8a6 6 0 0 1 0 8
+                   M18 5a10 10 0 0 1 0 14"/>
+        </svg>
+    </button>
+
+    <input type="range" id="volumeSlider"
+        min="0" max="100" value="100"
+        aria-label="Volume">
+</div>
+  <script src="sound.js"></script>
+  <script src="sketch.js" type="module">
+  </script>
+ </body>
+</html>
